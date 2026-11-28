@@ -1,6 +1,6 @@
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class SubGoal {
@@ -41,15 +41,15 @@ public class GAgent : MonoBehaviour
 
     bool invoked = false;
 
-    void CompleteAction() {
-
+    void CompleteAction() 
+    {
         currentAction.running = false;
         currentAction.PostPerform();
         invoked = false;
     }
 
-    void LateUpdate() {
-
+    void LateUpdate() 
+    {
         if (currentAction != null && currentAction.running) {
 
             if (currentAction.agent.hasPath && currentAction.agent.remainingDistance < 1.0f) {
@@ -93,7 +93,8 @@ public class GAgent : MonoBehaviour
         {
             currentAction = actionQueue.Dequeue();
 
-            if (currentAction.PrePerform()) {
+            if (currentAction.PrePerform()) 
+            {
 
                 if (currentAction.target == null && currentAction.targetTag != "") {
 

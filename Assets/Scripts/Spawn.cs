@@ -21,9 +21,4 @@ public class Spawn : MonoBehaviour {
         Instantiate(patientPrefab, this.transform.position, Quaternion.identity);
         Invoke("SpawnPatient", Random.Range(2, 11));
     }
-
-
-    void Update() {
-
-    }
 }

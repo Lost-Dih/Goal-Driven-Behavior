@@ -1130,6 +1130,7 @@ GameObject:
   - component: {fileID: 3007310712658289242}
   - component: {fileID: 4859349433871659285}
   - component: {fileID: 4935114875810867627}
+  - component: {fileID: 3048022349257500352}
   m_Layer: 0
   m_Name: Nurse
   m_TagString: Untagged
@@ -1208,6 +1209,33 @@ MonoBehaviour:
   duration: 0
   preConditions:
   - key: Waiting
+    value: 0
+  - key: FreeCubicle
+    value: 0
+  afterEffects:
+  - key: patientPickedUp
+    value: 0
+  agent: {fileID: 0}
+  running: 0
+--- !u!114 &3048022349257500352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2618188073631541129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 863de81875ce27c418c7e3815e7f931d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoToCubicle
+  actionName: GoToCubicle
+  cost: 1
+  target: {fileID: 0}
+  targetTag: 
+  duration: 0
+  preConditions:
+  - key: patientPickedUp
     value: 0
   afterEffects:
   - key: treatPatient

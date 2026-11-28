@@ -6,8 +6,8 @@ using UnityEngine;
 public class GetPatient : GAction {
 
     GameObject resource;
-    public override bool PrePerform() {
-
+    public override bool PrePerform() 
+    {
         target = GWorld.Instance.RemovePatient();
         if (target == null) return false;
 
