@@ -3020,6 +3020,7 @@ GameObject:
   - component: {fileID: 4878841120636461312}
   - component: {fileID: 4688158924974223329}
   - component: {fileID: 745045913672153663}
+  - component: {fileID: 7392193600318343884}
   m_Layer: 0
   m_Name: Patient
   m_TagString: Untagged
@@ -3165,6 +3166,31 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GAgentVisual
   thisAgent: {fileID: 8736394860876975922}
+--- !u!114 &7392193600318343884
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7881807149238628900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bc7c3c9f85b90646aaa03cb659fc5b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GetTreated
+  actionName: GetTreated
+  cost: 1
+  target: {fileID: 0}
+  targetTag: 
+  duration: 0
+  preConditions:
+  - key: atHospital
+    value: 0
+  afterEffects:
+  - key: isTreated
+    value: 0
+  agent: {fileID: 0}
+  running: 0
 --- !u!1 &7927236269272520591
 GameObject:
   m_ObjectHideFlags: 0
