@@ -26,13 +26,12 @@ public class GetPatient : GAction {
         return true;
     }
 
-    public override bool PostPerform() {
+    public override bool PostPerform() 
+    {
+        GWorld.Instance.GetWorld().ModifyState("Waiting", -1);
 
-        //GWorld.Instance.GetWorld().ModifyState("Waiting", -1);
-
-        //if(target)
-            //target.GetComponent<GAgent>().inventory.AddItem(resource);
-
+        if(target)
+            target.GetComponent<GAgent>().inventory.AddItem(resource);
         return true;
     }
 
