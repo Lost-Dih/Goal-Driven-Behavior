@@ -5,23 +5,24 @@ using UnityEngine;
 
 public class GetPatient : GAction {
 
-    //GameObject resource;
+    GameObject resource;
     public override bool PrePerform() {
 
-        //target = GWorld.Instance.RemovePatient();
-        //if (target == null) return false;
+        target = GWorld.Instance.RemovePatient();
+        if (target == null) return false;
 
-        //resource = GWorld.Instance.RemoveCubicle();
+        resource = GWorld.Instance.RemoveCubicle();
 
-        /*if (resource != null) inventory.AddItem(resource);
-        else {
-
+        if (resource != null) 
+            inventory.AddItem(resource);
+        else 
+        {
             GWorld.Instance.AddPatient(target);
             target = null;
             return false;
-        }*/
+        }
 
-        //GWorld.Instance.GetWorld().ModifyState("FreeCubicle", -1);
+        GWorld.Instance.GetWorld().ModifyState("FreeCubicle", -1);
         return true;
     }
 
