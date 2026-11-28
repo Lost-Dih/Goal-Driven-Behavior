@@ -1,24 +1,26 @@
 using UnityEngine;
 
-public class Spawn : MonoBehaviour {
-
+public class Spawn : MonoBehaviour 
+{
     public GameObject patientPrefab;
     public int numPatients;
 
-    void Start() {
+    public float spawnInterval = 10f;
 
+    void Start() 
+    {
         for (int i = 0; i < numPatients; ++i) 
         { 
         
             Instantiate(patientPrefab, this.transform.position, Quaternion.identity);
         }
 
-        Invoke("SpawnPatient", 5);
+        Invoke("SpawnPatient", spawnInterval);
     }
 
-    void SpawnPatient() {
-
+    void SpawnPatient() 
+    {
         Instantiate(patientPrefab, this.transform.position, Quaternion.identity);
-        Invoke("SpawnPatient", Random.Range(2, 11));
+        Invoke("SpawnPatient", spawnInterval);
     }
 }

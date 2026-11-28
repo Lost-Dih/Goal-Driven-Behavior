@@ -1233,7 +1233,7 @@ MonoBehaviour:
   cost: 1
   target: {fileID: 0}
   targetTag: 
-  duration: 0
+  duration: 2
   preConditions:
   - key: patientPickedUp
     value: 0

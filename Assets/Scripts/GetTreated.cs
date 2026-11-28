@@ -13,9 +13,11 @@ public class GetTreated : GAction
 
     public override bool PostPerform() 
     {
-        GWorld.Instance.GetWorld().ModifyState("Treated", 1);
+        GWorld.Instance.GetWorld().ModifyState("Treated", -1);
         beliefs.ModifyState("isCured", 1);
+        GWorld.Instance.AddCubicle(target);
         inventory.RemoveItem(target);
+        GWorld.Instance.GetWorld().ModifyState("FreeCubicle", 1);
         return true;
     }
 
